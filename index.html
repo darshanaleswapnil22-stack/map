@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India State & City Population Map</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel info-panel">
+      <h1>India Interactive Map</h1>
+      <p>Click any state on the map to view cities. Then click a city marker to view its population.</p>
+      <div class="details">
+        <h2 id="selected-state">Select a state</h2>
+        <p id="selected-city">City details will appear here.</p>
+      </div>
+      <div class="legend">
+        <span><i class="dot state-dot"></i> State</span>
+        <span><i class="dot city-dot"></i> City</span>
+      </div>
+    </section>
+
+    <section class="panel map-panel">
+      <div id="map" class="india-map" aria-label="Interactive India map"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
